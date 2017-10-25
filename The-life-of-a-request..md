@@ -14,13 +14,13 @@ You see that a request is only a set of variable that the server has to handle c
 
 ## The router : What do you want ?
 The router is the first object to see the request. Its role is to identify the request.<br>
-It analyse the url and identify what it means.<br>
+It analyses the url and identifies what it means.<br>
 It determines if this is the url to see a blog article or to edit it or just to see the home page...<br>
 
 ## The firewall : Are you allowed to ask this ?
 When the router has identified what the url means, the firewall check if the client has the authorization to ask this.<br>
 It checks if the client can access this url.<br>
-If the user is not allowed, it will blocked him.<br>
+If the user is not allowed, it will blocked him (Return 403).<br>
 
 ## The controller : I'm the worker
 The controller is the object that will do the work ask by the client.<br>
@@ -30,7 +30,6 @@ The controller is the main aspect of a request. It is where all the work specifi
 It is often where you will have all your code.<br>
 
 ## To sum up
-httpRequest -> (Routeur -> Firewall -> Controller) -> httpResponse<br>
+**httpRequest **-> (Routeur -> Firewall -> **Controller**) -> **httpResponse**<br>
 The three objects above are the main aspect of how the library handles a request.<br>
 Of course, there is a lot of sub process but you should always have in mind this basic introduction.<br> 
-
