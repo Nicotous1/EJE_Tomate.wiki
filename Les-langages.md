@@ -9,7 +9,7 @@ The ERP uses the library Material Angular. It has precoded part that you can use
 Material Angular is a library built on AngularJs.
 
 So to sum up, to developp the user interface : 
-* You must learn first the basics of Angular [https://docs.angularjs.org/tutorial/](there) or [here](https://openclassrooms.com/courses/developpez-vos-applications-web-avec-angularjs/installez-votre-environnement)<br>You can look at everything but if you are lazy, you can just look about the [Scope](https://docs.angularjs.org/guide/scope) and the [Scope](https://docs.angularjs.org/guide/controller).
+* You must learn first the basics of Angular [https://docs.angularjs.org/tutorial/](there) or [here](https://openclassrooms.com/courses/developpez-vos-applications-web-avec-angularjs/installez-votre-environnement)<br>You can look at everything but if you are lazy, you can just look about the [Scope](https://docs.angularjs.org/guide/scope) and the [Controller](https://docs.angularjs.org/guide/controller).
 * Then you can learn Material Angular
   * Fisrt the grid system (it is how you position the different element of your user interface)<br>[Here](https://material.angularjs.org/latest/layout/introduction)
   * Then look at the demos, [Here](https://material.angularjs.org/latest/demo/)
