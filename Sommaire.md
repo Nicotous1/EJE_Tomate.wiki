@@ -1,4 +1,3 @@
-# Sommaire
 This is for the next DSI to learn how works the ERP.
 
 ## Les bases  
