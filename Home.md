@@ -2,7 +2,7 @@
 This is for the next DSI to learn how works the ERP.
 
 ## Les bases  
-* [Comment marche le site ? (Différents langages)](https://github.com/Nicotous1/EJE_Tomate/wiki/How-works-the-site-%3F)
+* [Les langages](https://github.com/Nicotous1/EJE_Tomate/wiki/How-works-the-site-%3F)
 
   
 ## Le back-end
