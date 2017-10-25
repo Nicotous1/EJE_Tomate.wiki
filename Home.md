@@ -1,4 +1,6 @@
 # Sommaire
+This is for the next DSI to learn how works the ERP.
+
 ## Les bases  
 * Comment marche un serveur ?
 * Quelles sont les librairies utilisées ?
