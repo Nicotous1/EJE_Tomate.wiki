@@ -19,4 +19,7 @@
 * Faire une requête
 * Crée une modal
 
+## Les structures classiques
+ * Page listant une entity
+ * Formulaire pour une entity
 
