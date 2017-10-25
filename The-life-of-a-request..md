@@ -30,6 +30,6 @@ The controller is the main aspect of a request. It is where all the work specifi
 It is often where you will have all your code.<br>
 
 ## To sum up
-**httpRequest ** -> (Routeur -> Firewall -> **Controller**) -> **httpResponse**<br>
+**httpRequest** -> (Routeur -> Firewall -> **Controller**) -> **httpResponse**<br>
 The three objects above are the main aspect of how the library handles a request.<br>
 Of course, there is a lot of sub process but you should always have in mind this basic introduction.<br> 
