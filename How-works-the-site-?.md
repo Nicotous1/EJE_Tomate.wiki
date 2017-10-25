@@ -1,4 +1,3 @@
-# How works the site ?
 The site is splited in two parts called, the back-end and the frond-end.
 
 ## The frontend
