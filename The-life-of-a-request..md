@@ -1,6 +1,6 @@
 # The life of a request
 In this section, you will learn how a request is handle by the library.<br>
-So, you will learn about all the object that handle the request, in which order and what are their role.<br>
+So, you will learn about all the objects that handle the request, in which order and what are their roles.<br>
 ## What is a request ?
 A request is the inbound data for the server. It is coming from the browser, it is its way of asking something.<br>
 For example, the client write a beautiful text about his wife on his browser and want to add it to his blog.<br>
