@@ -2,7 +2,7 @@
 This is for the next DSI to learn how works the ERP.
 
 ## Les bases  
-* Comment marche un serveur ?
+* Comment marche le site ? (Différents langages)
 * Quelles sont les librairies utilisées ?
 
   
