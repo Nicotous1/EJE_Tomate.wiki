@@ -16,6 +16,7 @@ This is for the next DSI to learn how works the ERP.
   * Récupérer et sauvegarder son entité
   * Faire des requêtes complexes
 ## Le front-end
+* Les astuces de bases
 * Les bases d'Angular
 * Crée une liste
 * Faire une requête
