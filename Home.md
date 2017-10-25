@@ -6,7 +6,7 @@
   
 ## Le back-end
 * Les astuces de bases en PHP
-* Comment est traitée une requête ?
+* [Comment est traitée une requête ?](https://github.com/Nicotous1/EJE_Tomate/wiki/The-life-of-a-request.)
 * Les dossiers (MVC)
 * Faire son "Hello world"
 * Les entités
