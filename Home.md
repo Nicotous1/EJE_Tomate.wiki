@@ -9,7 +9,7 @@ This is for the next DSI to learn how works the ERP.
 * [Comment est traitée une requête ?](https://github.com/Nicotous1/EJE_Tomate/wiki/The-life-of-a-request.)
 * Les dossiers (MVC)
 * Faire son "Hello world"
-  * Crée une route
+  * [Crée une route](https://github.com/Nicotous1/EJE_Tomate/wiki/Créer-une-route/)
   * Coder la fonction du controller
   * Crée un template
 * Les entités
