@@ -1,5 +1,13 @@
-Comme vu dans la vie d'une requête, le premier acteur à récupérer une requête est le routeur.
-Le routeur est l'objet qui gère les routes. Question légitime : c'est quoi une route? 
+# Sommaire :
+* [C'est quoi une route](#cest-quoi-une-route-)
+* Coder une route
+  * [Les paramètres d'une route](#les-param%C3%A8tres-dune-route)
+  * En PHP
+    * [Le fichier](#le-fichier)
+    * [Le minimum](#le-minimum)
+    * [La basique](#la-basique)
+    * [Avec paramètres](#avec-param%C3%A8tres)
+
 
 # C'est quoi une route ?
 Lors de ta vie sur le web, tu as du te rendre compte que tu navigue grâce à des urls.<br>
@@ -60,5 +68,13 @@ Cette string est rajoutée au début des variables _**pattern**_ et _**construct
 * **prefix_name (string) :**<br>
 Cette string est rajoutée au début des variables _**name**_.
 
-Pas de panique, je vais expliquer chacun de ses paramètres.<br>
+## En PHP
+
+### Le fichier
+
+### Le minimum
+
+### La basique
+
+### Avec paramètres
 
