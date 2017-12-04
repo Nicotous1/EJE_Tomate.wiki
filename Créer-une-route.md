@@ -30,13 +30,35 @@ Avec une méthode "show_article"<br>
 Ainsi l'URL "Article/15/" retournerait le résultat de la fonction show_article avec en paramètre "id=15".<br>
 
 # Coder une route
+## Les paramètres d'une route
 Voici tous les paramètres d'une route.<br>
-* method (string)
-* pattern (string)
-* level (int)
-* controller (string)
-* prefix_url (string)
-* prefix_name (string)
+* **name (string) :**<br>
+Le nom de la route.
+* **method (string) :**<br>
+Le nom de la méthode a appeler.
+* **pattern (string) :**<br>
+Le pattern de la route. Soit une REGEX PHP.
+* **constructor (string) :**<br>
+Le constructeur est une string qui permet de construire l'URL.<br>
+Il est utilisé lorsque que l'on veut l'URL d'une route pour faire un lien sur notre page.<br>
+* **level (int) :**<br>
+Le level de l'utilisateur minimum pour accéder à la route. Une page administrateur serait de niveau 2.
+* **controller (string) :**<br>
+Toute méthode appartient à un objet, qui ici se nomme un controller.<br>
+Ce paramètre est donc le nom du Controller ayant la méthode.<br>
+
+
+Les paramètres suivant ne sont pas spécifique à une route mais à un groupe de route (module).<br>
+Par exemple, il y a le module administrateur.<br>
+Toutes les routes commencent par "Admin/" et leurs noms commencent par "Admin"<br>
+Cela permet de ne pas réécrire à chaque fois pour toutes les routes du modules les préfixes.<br>
+En soit, ces paramètres pourraient ne pas exister.
+
+
+* **prefix_url (string) :**<br>
+Cette string est rajoutée au début des variables _**pattern**_ et _**constructor**_.
+* **prefix_name (string) :**<br>
+Cette string est rajoutée au début des variables _**name**_.
 
 Pas de panique, je vais expliquer chacun de ses paramètres.<br>
 
